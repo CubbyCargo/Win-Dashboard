@@ -1,0 +1,434 @@
+{
+  "demo": true,
+  "updated_at": "2026-12-15 (sample)",
+  "bookings": [
+    {
+      "ord": "DEMO-001",
+      "date_won": "2026-12-01",
+      "customer": "Demo customer 1",
+      "bde": "BDE 1",
+      "reporting_lane": "Far East to Trinidad",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-002",
+      "date_won": "2026-12-02",
+      "customer": "Demo customer 2",
+      "bde": "BDE 2",
+      "reporting_lane": "USA to Trinidad",
+      "freight_type": "FCL",
+      "teu": 4,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-003",
+      "date_won": "2026-12-03",
+      "customer": "Demo customer 3",
+      "bde": "BDE 3",
+      "reporting_lane": "South America to Trinidad",
+      "freight_type": "FCL",
+      "teu": null,
+      "rhb": null,
+      "flags": [
+        "Container details missing"
+      ]
+    },
+    {
+      "ord": "DEMO-004",
+      "date_won": "2026-12-04",
+      "customer": "Demo customer 4",
+      "bde": "BDE 4",
+      "reporting_lane": "Far East to Guyana",
+      "freight_type": "FCL",
+      "teu": 1,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-005",
+      "date_won": "2026-12-05",
+      "customer": "Demo customer 5",
+      "bde": "BDE 1",
+      "reporting_lane": "Trinidad Exports",
+      "freight_type": "FCL",
+      "teu": 6,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-006",
+      "date_won": "2026-12-06",
+      "customer": "Demo customer 6",
+      "bde": "BDE 2",
+      "reporting_lane": "USA to Guyana",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-007",
+      "date_won": "2026-12-07",
+      "customer": "Demo customer 7",
+      "bde": "BDE 3",
+      "reporting_lane": "South America to Guyana",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-008",
+      "date_won": "2026-12-08",
+      "customer": "Demo customer 8",
+      "bde": "BDE 4",
+      "reporting_lane": "Far East to Suriname",
+      "freight_type": "FCL",
+      "teu": 4,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-009",
+      "date_won": "2026-12-09",
+      "customer": "Demo customer 9",
+      "bde": "BDE 1",
+      "reporting_lane": "USA to Suriname",
+      "freight_type": "FCL",
+      "teu": null,
+      "rhb": null,
+      "flags": [
+        "Container details missing"
+      ]
+    },
+    {
+      "ord": "DEMO-010",
+      "date_won": "2026-12-10",
+      "customer": "Demo customer 10",
+      "bde": "BDE 2",
+      "reporting_lane": "South America to Suriname",
+      "freight_type": "FCL",
+      "teu": 1,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-011",
+      "date_won": "2026-12-11",
+      "customer": "Demo customer 11",
+      "bde": "BDE 3",
+      "reporting_lane": "Europe",
+      "freight_type": "FCL",
+      "teu": 6,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-012",
+      "date_won": "2026-12-12",
+      "customer": "Demo customer 12",
+      "bde": "BDE 4",
+      "reporting_lane": "Far East to Trinidad",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-013",
+      "date_won": "2026-12-13",
+      "customer": "Demo customer 13",
+      "bde": "BDE 1",
+      "reporting_lane": "USA to Trinidad",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-014",
+      "date_won": "2026-12-14",
+      "customer": "Demo customer 14",
+      "bde": "BDE 2",
+      "reporting_lane": "South America to Trinidad",
+      "freight_type": "FCL",
+      "teu": 4,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-015",
+      "date_won": "2026-12-15",
+      "customer": "Demo customer 15",
+      "bde": "BDE 3",
+      "reporting_lane": "Far East to Guyana",
+      "freight_type": "FCL",
+      "teu": null,
+      "rhb": null,
+      "flags": [
+        "Container details missing"
+      ]
+    },
+    {
+      "ord": "DEMO-016",
+      "date_won": "2026-12-01",
+      "customer": "Demo customer 16",
+      "bde": "BDE 4",
+      "reporting_lane": "Trinidad Exports",
+      "freight_type": "FCL",
+      "teu": 1,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-017",
+      "date_won": "2026-12-02",
+      "customer": "Demo customer 17",
+      "bde": "BDE 1",
+      "reporting_lane": "USA to Guyana",
+      "freight_type": "FCL",
+      "teu": 6,
+      "rhb": null,
+      "flags": []
+    },
+    {
+      "ord": "DEMO-018",
+      "date_won": "2026-12-03",
+      "customer": "Demo customer 18",
+      "bde": "BDE 2",
+      "reporting_lane": "South America to Guyana",
+      "freight_type": "FCL",
+      "teu": 2,
+      "rhb": null,
+      "flags": []
+    }
+  ],
+  "meetings": [
+    {
+      "id": "M0",
+      "bde": "BDE 1",
+      "customer": "Demo prospect 1",
+      "date": "2026-12-14",
+      "status": "Completed",
+      "outcome": "Won",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M1",
+      "bde": "BDE 2",
+      "customer": "Demo prospect 2",
+      "date": "2026-12-15",
+      "status": "Completed",
+      "outcome": "Lost",
+      "reason": "Pricing",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M2",
+      "bde": "BDE 3",
+      "customer": "Demo prospect 3",
+      "date": "2026-12-16",
+      "status": "Completed",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M3",
+      "bde": "BDE 4",
+      "customer": "Demo prospect 4",
+      "date": "2026-12-17",
+      "status": "Completed",
+      "outcome": "Won",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M4",
+      "bde": "BDE 1",
+      "customer": "Demo prospect 5",
+      "date": "2026-12-18",
+      "status": "Completed",
+      "outcome": "Lost",
+      "reason": "Pricing",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M5",
+      "bde": "BDE 2",
+      "customer": "Demo prospect 6",
+      "date": "2026-12-14",
+      "status": "Completed",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M6",
+      "bde": "BDE 3",
+      "customer": "Demo prospect 7",
+      "date": "2026-12-15",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M7",
+      "bde": "BDE 4",
+      "customer": "Demo prospect 8",
+      "date": "2026-12-16",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M8",
+      "bde": "BDE 1",
+      "customer": "Demo prospect 9",
+      "date": "2026-12-17",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M9",
+      "bde": "BDE 2",
+      "customer": "Demo prospect 10",
+      "date": "2026-12-18",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M10",
+      "bde": "BDE 3",
+      "customer": "Demo prospect 11",
+      "date": "2026-12-14",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    },
+    {
+      "id": "M11",
+      "bde": "BDE 4",
+      "customer": "Demo prospect 12",
+      "date": "2026-12-15",
+      "status": "Scheduled",
+      "outcome": "Pending",
+      "reason": "",
+      "meeting_type": "New business",
+      "follow_up_date": null,
+      "comments": "",
+      "ord": null
+    }
+  ],
+  "targets": [
+    {
+      "month": "2026-12",
+      "lane": "Far East to Trinidad",
+      "target": 150
+    },
+    {
+      "month": "2026-12",
+      "lane": "USA to Trinidad",
+      "target": 100
+    },
+    {
+      "month": "2026-12",
+      "lane": "South America to Trinidad",
+      "target": 50
+    },
+    {
+      "month": "2026-12",
+      "lane": "Far East to Guyana",
+      "target": 50
+    },
+    {
+      "month": "2026-12",
+      "lane": "Trinidad Exports",
+      "target": 50
+    },
+    {
+      "month": "2026-12",
+      "lane": "USA to Guyana",
+      "target": 25
+    },
+    {
+      "month": "2026-12",
+      "lane": "South America to Guyana",
+      "target": 50
+    },
+    {
+      "month": "2026-12",
+      "lane": "Far East to Suriname",
+      "target": 20
+    },
+    {
+      "month": "2026-12",
+      "lane": "USA to Suriname",
+      "target": 10
+    },
+    {
+      "month": "2026-12",
+      "lane": "South America to Suriname",
+      "target": 10
+    },
+    {
+      "month": "2026-12",
+      "lane": "Europe",
+      "target": 10
+    }
+  ],
+  "bdes": [
+    "BDE 1",
+    "BDE 2",
+    "BDE 3",
+    "BDE 4"
+  ],
+  "booking_targets": {
+    "2026-12": 120
+  }
+}
