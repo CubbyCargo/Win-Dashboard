@@ -1,3 +1,5 @@
-# Cubby Win Dashboard V2
+# Cubby Win Dashboard V3
 Upload index.html, logo.webp and data.json to the root of a GitHub repository. Enable Pages from the main branch / root. Only synthetic data is included. Do not upload live customer or employee data to public GitHub Pages. For local testing run `python -m http.server 8000` in this folder and open http://localhost:8000.
 The demo starts in December 2026, week of Dec 14. The live mode starts with the Trinidad local month and week. Feed refresh every 60 seconds. Targets and BDE roster in data.json are configurable; booking target 120 and lane targets are illustrative and require confirmation. The live feed and meeting entry workflow are not connected. Missing TEUs are excluded from the sum and flagged. Empty schedule cells mean no recorded meeting, not confirmed office presence. Screen can grow if many meetings are entered; test with actual roster and TV resolution. Details button opens secondary reports.
+
+V3: alphabetical nine-person roster, clearer lane rows and totals, simplified sales table. All sample activity is fictional.
